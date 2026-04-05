@@ -1,0 +1,3 @@
+# Copy this file to gradle.properties and set your local Spotify client ID.
+org.gradle.configuration-cache=true
+spotify.clientId=YOUR_SPOTIFY_CLIENT_ID
